@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Dashboard — Smart Resource Allocation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+        <div class="logo">S</div>
+        <div class="brand-name">Smart Resource<small>Volunteer Portal</small></div>
+    </div>
+    <nav class="sidebar-nav">
+        <div class="nav-section-label">Main</div>
+        <a href="#" class="active"><span class="nav-icon">📊</span> Dashboard</a>
+        <a href="#"><span class="nav-icon">📋</span> My Tasks <span class="badge">5</span></a>
+        <a href="#"><span class="nav-icon">📅</span> Upcoming Events</a>
+        <div class="nav-section-label">Activity</div>
+        <a href="#"><span class="nav-icon">🗺️</span> Distribution Map</a>
+        <a href="#"><span class="nav-icon">📄</span> Activity Log</a>
+        <div class="nav-section-label">Account</div>
+        <a href="#"><span class="nav-icon">👤</span> My Profile</a>
+        <a href="#"><span class="nav-icon">⚙️</span> Settings</a>
+    </nav>
+    <div class="sidebar-footer">
+        <a href="index.html" id="logoutBtn"><span class="nav-icon">🚪</span> Logout</a>
+    </div>
+</aside>
+
+<main class="main-content">
+    <header class="topbar">
+        <div class="topbar-left">
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <div class="topbar-title">
+                <h2>Volunteer Dashboard</h2>
+                <p>Thank you for making a difference!</p>
+            </div>
+        </div>
+        <div class="topbar-right">
+            <button class="notif-btn">🔔<span class="dot"></span></button>
+            <div class="user-avatar">
+                <div class="avatar-circle volunteer-role" id="avatarInitials">V</div>
+                <div class="user-info">
+                    <div class="user-name" id="userName">Volunteer</div>
+                    <div class="user-role-text">Volunteer</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-content">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon green">✅</div>
+                <div class="stat-info"><h3>28</h3><p>Tasks Completed</p><span class="trend up">↑ 18% this month</span></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon blue">📋</div>
+                <div class="stat-info"><h3>5</h3><p>Active Tasks</p></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon orange">⏱️</div>
+                <div class="stat-info"><h3>120</h3><p>Hours Volunteered</p><span class="trend up">↑ 25%</span></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon teal">👨‍👩‍👧‍👦</div>
+                <div class="stat-info"><h3>340</h3><p>People Helped</p><span class="trend up">↑ 30%</span></div>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <div class="card">
+                <div class="card-header"><h3>Assigned Tasks</h3><a href="#" class="view-all">View All</a></div>
+                <div class="card-body">
+                    <table class="data-table">
+                        <thead><tr><th>Task</th><th>Location</th><th>Due Date</th><th>Status</th></tr></thead>
+                        <tbody>
+                            <tr><td>Food Distribution - Zone A</td><td>Community Center</td><td>Apr 29, 2026</td><td><span class="status active">In Progress</span></td></tr>
+                            <tr><td>Medical Camp Setup</td><td>Village Hall</td><td>Apr 30, 2026</td><td><span class="status pending">Upcoming</span></td></tr>
+                            <tr><td>School Supply Delivery</td><td>Sunrise School</td><td>May 01, 2026</td><td><span class="status pending">Upcoming</span></td></tr>
+                            <tr><td>Shelter Construction Aid</td><td>Relief Site B</td><td>May 03, 2026</td><td><span class="status pending">Upcoming</span></td></tr>
+                            <tr><td>Water Purifier Installation</td><td>Block C Colony</td><td>May 05, 2026</td><td><span class="status active">In Progress</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div>
+                <div class="card" style="margin-bottom:24px">
+                    <div class="card-header"><h3>Impact Overview</h3></div>
+                    <div class="card-body">
+                        <div class="progress-bar-wrapper">
+                            <div class="progress-label"><span>Monthly Task Goal</span><span>72%</span></div>
+                            <div class="progress-track"><div class="progress-fill green" style="width:72%"></div></div>
+                        </div>
+                        <div class="progress-bar-wrapper">
+                            <div class="progress-label"><span>Hours Goal (150h)</span><span>80%</span></div>
+                            <div class="progress-track"><div class="progress-fill blue" style="width:80%"></div></div>
+                        </div>
+                        <div class="progress-bar-wrapper">
+                            <div class="progress-label"><span>Community Reach</span><span>56%</span></div>
+                            <div class="progress-track"><div class="progress-fill orange" style="width:56%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header"><h3>Upcoming Events</h3></div>
+                    <div class="card-body">
+                        <ul class="activity-list">
+                            <li class="activity-item">
+                                <div class="activity-dot green"></div>
+                                <div><div class="activity-text"><strong>Health Camp</strong> at Community Center</div><div class="activity-time">Apr 30, 2026 • 9:00 AM</div></div>
+                            </li>
+                            <li class="activity-item">
+                                <div class="activity-dot blue"></div>
+                                <div><div class="activity-text"><strong>Tree Plantation Drive</strong> at City Park</div><div class="activity-time">May 02, 2026 • 7:00 AM</div></div>
+                            </li>
+                            <li class="activity-item">
+                                <div class="activity-dot orange"></div>
+                                <div><div class="activity-text"><strong>Volunteer Training</strong> online session</div><div class="activity-time">May 04, 2026 • 5:00 PM</div></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

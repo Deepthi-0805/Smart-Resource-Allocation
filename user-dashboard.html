@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard — Smart Resource Allocation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+        <div class="logo">S</div>
+        <div class="brand-name">Smart Resource<small>Allocation System</small></div>
+    </div>
+    <nav class="sidebar-nav">
+        <div class="nav-section-label">Main</div>
+        <a href="#" class="active"><span class="nav-icon">📊</span> Dashboard</a>
+        <a href="#"><span class="nav-icon">📋</span> My Requests <span class="badge">3</span></a>
+        <a href="#"><span class="nav-icon">📦</span> Available Resources</a>
+        <div class="nav-section-label">Account</div>
+        <a href="#"><span class="nav-icon">👤</span> My Profile</a>
+        <a href="#"><span class="nav-icon">🕐</span> Request History</a>
+        <a href="#"><span class="nav-icon">⚙️</span> Settings</a>
+    </nav>
+    <div class="sidebar-footer">
+        <a href="index.html" id="logoutBtn"><span class="nav-icon">🚪</span> Logout</a>
+    </div>
+</aside>
+
+<main class="main-content">
+    <header class="topbar">
+        <div class="topbar-left">
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <div class="topbar-title">
+                <h2>User Dashboard</h2>
+                <p>Welcome back! Here's your resource overview.</p>
+            </div>
+        </div>
+        <div class="topbar-right">
+            <button class="notif-btn">🔔<span class="dot"></span></button>
+            <div class="user-avatar">
+                <div class="avatar-circle user-role" id="avatarInitials">U</div>
+                <div class="user-info">
+                    <div class="user-name" id="userName">User</div>
+                    <div class="user-role-text">User</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-content">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon blue">📋</div>
+                <div class="stat-info"><h3>12</h3><p>Total Requests</p><span class="trend up">↑ 8% this month</span></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon green">✅</div>
+                <div class="stat-info"><h3>9</h3><p>Approved</p><span class="trend up">↑ 12%</span></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon orange">⏳</div>
+                <div class="stat-info"><h3>3</h3><p>Pending</p></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon purple">📦</div>
+                <div class="stat-info"><h3>47</h3><p>Resources Available</p></div>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <div class="card">
+                <div class="card-header"><h3>My Recent Requests</h3><a href="#" class="view-all">View All</a></div>
+                <div class="card-body">
+                    <table class="data-table">
+                        <thead><tr><th>Request</th><th>Category</th><th>Date</th><th>Status</th></tr></thead>
+                        <tbody>
+                            <tr><td>Medical Supplies Kit</td><td>Healthcare</td><td>Apr 26, 2026</td><td><span class="status approved">Approved</span></td></tr>
+                            <tr><td>Educational Books (50)</td><td>Education</td><td>Apr 24, 2026</td><td><span class="status pending">Pending</span></td></tr>
+                            <tr><td>Food Package - Family</td><td>Food & Nutrition</td><td>Apr 22, 2026</td><td><span class="status approved">Approved</span></td></tr>
+                            <tr><td>Shelter Repair Kit</td><td>Housing</td><td>Apr 20, 2026</td><td><span class="status pending">Pending</span></td></tr>
+                            <tr><td>Winter Clothing Set</td><td>Clothing</td><td>Apr 18, 2026</td><td><span class="status rejected">Rejected</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-header"><h3>Quick Actions</h3></div>
+                <div class="card-body">
+                    <div class="quick-actions">
+                        <button class="action-btn"><span class="action-icon">📝</span><span class="action-label">New Request</span></button>
+                        <button class="action-btn"><span class="action-icon">📦</span><span class="action-label">Browse Resources</span></button>
+                        <button class="action-btn"><span class="action-icon">📞</span><span class="action-label">Contact Support</span></button>
+                        <button class="action-btn"><span class="action-icon">📄</span><span class="action-label">View Reports</span></button>
+                    </div>
+                    <div style="margin-top:24px">
+                        <div class="progress-bar-wrapper">
+                            <div class="progress-label"><span>Request Fulfillment Rate</span><span>75%</span></div>
+                            <div class="progress-track"><div class="progress-fill green" style="width:75%"></div></div>
+                        </div>
+                        <div class="progress-bar-wrapper">
+                            <div class="progress-label"><span>Profile Completion</span><span>60%</span></div>
+                            <div class="progress-track"><div class="progress-fill blue" style="width:60%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

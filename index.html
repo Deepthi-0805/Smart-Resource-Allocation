@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smart Resource Allocation System - Login Portal">
+    <title>Smart Resource Allocation System — Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    <div class="bg-overlay"></div>
+    <div class="login-wrapper">
+        <div class="login-card" id="loginCard">
+            <div class="brand-section">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 48 48" fill="none">
+                        <circle cx="24" cy="24" r="22" stroke="url(#g1)" stroke-width="3" fill="none"/>
+                        <path d="M24 12C17.4 12 12 17.4 12 24s5.4 12 12 12 12-5.4 12-12" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                        <path d="M24 18v12M18 24h12" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round"/>
+                        <circle cx="24" cy="24" r="3" fill="url(#g1)"/>
+                        <defs><linearGradient id="g1" x1="0" y1="0" x2="48" y2="48"><stop offset="0%" stop-color="#2196F3"/><stop offset="100%" stop-color="#4CAF50"/></linearGradient></defs>
+                    </svg>
+                </div>
+                <h1 class="brand-title">Smart Resource Allocation</h1>
+                <p class="brand-subtitle">Empowering Communities, Optimizing Impact</p>
+            </div>
+            <form id="loginForm" class="login-form" novalidate>
+                <div class="form-group" id="roleGroup">
+                    <label for="roleSelect" class="form-label">Select Role</label>
+                    <div class="select-wrapper">
+                        <select id="roleSelect" required>
+                            <option value="" disabled selected>Choose your role…</option>
+                            <option value="user">👤 User</option>
+                            <option value="admin">🛡️ Admin</option>
+                            <option value="volunteer">🤝 Volunteer</option>
+                        </select>
+                        <svg class="select-arrow" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+                    </div>
+                </div>
+                <div class="form-group" id="emailGroup">
+                    <label for="emailInput" class="form-label">Email Address</label>
+                    <input type="email" id="emailInput" placeholder="you@organization.com" required autocomplete="email">
+                    <span class="error-msg" id="emailError"></span>
+                </div>
+                <div class="form-group" id="passwordGroup">
+                    <label for="passwordInput" class="form-label">Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="passwordInput" placeholder="Enter your password" required autocomplete="current-password">
+                        <button type="button" class="toggle-password" id="togglePassword" aria-label="Toggle password visibility">
+                            <svg class="eye-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M10 12a2 2 0 100-4 2 2 0 000 4z"/><path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                        </button>
+                    </div>
+                    <span class="error-msg" id="passwordError"></span>
+                </div>
+                <div class="form-extras">
+                    <label class="remember-label" for="rememberMe">
+                        <input type="checkbox" id="rememberMe">
+                        <span class="custom-checkbox"></span>
+                        Remember me
+                    </label>
+                    <a href="#" class="forgot-link" id="forgotPasswordLink">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary" id="loginBtn">
+                    <span class="btn-text">Sign In</span>
+                    <span class="btn-loader" style="display:none"><svg class="spinner" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" fill="none" stroke-dasharray="30 70" stroke-linecap="round"/></svg></span>
+                </button>
+                <div class="divider"><span>or</span></div>
+                <button type="button" class="btn btn-secondary" id="registerBtn">Create New Account</button>
+            </form>
+            <p class="card-footer">By signing in, you agree to our <a href="#">Terms of Service</a> &amp; <a href="#">Privacy Policy</a></p>
+        </div>
+    </div>
+    <div class="toast-container" id="toastContainer"></div>
+    <script src="script.js"></script>
+</body>
+</html>
